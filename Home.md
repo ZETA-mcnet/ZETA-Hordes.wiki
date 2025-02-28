@@ -7,5 +7,3 @@ Welcome to the official documentation for ZETA-Hordes, an advanced zombie horde 
 - [Configuration Guide](./Configuration)
 - [Commands & Permissions](./Commands-and-Permissions)
 - [Custom Zombies](./Custom-Zombies)
-- [API Documentation](./API)
-- [FAQ](./FAQ)
